@@ -1,9 +1,7 @@
 
-Frequently asked questions.
-
 1. what is system volume?
 
-2 what is non system volume?
+2. what is non system volume?
 
 3. how can a make a volume identified as system to be non system?
 
