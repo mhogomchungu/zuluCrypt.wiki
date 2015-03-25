@@ -1,13 +1,35 @@
 
-1. what is system volume?
+1. What is system volume?
+   A system volume is defined as a volume that is either known to the system or resides in a hard drive
+   that is located inside the computer.A volumes is defined to be known to the system if it has an
+   entry in "/etc/fstab","/etc/crypttab","/etc/zuluCrypt/system_volumes.list" or if udev identifies it
+   as system if udev is enabled.
 
-2. what is non system volume?
+2. What is non system volume?
+   A non system volume is a volume that is either unknown to the system,resides in a hard drive 
+   that is located outside the computer(ie an external hard drive) or has an entry in
+   "/etc/zuluCrypt/nonsystem_volumes.list".
 
-3. how can a make a volume identified as system to be non system?
+3. How can a make a volume identified as system to be non system?
+   Add it to "/etc/zuluCrypt/nonsystem_volumes.list".
+   The addition above can be done with a GUI by starting zuluCrypt-gui from root's account and the
+   clicking the menu->options->manage system volumes.
 
-4. how can i make a volume identified as non system to be system?
+4. How can i make a volume identified as non system to be system?
+   Add it to "/etc/zuluCrypt/system_volumes.list"
+   The addition can be done with a GUI by starting zuluCryp-gui from root's account and then
+   clicking the menu->options->manage non system volumes.
 
-5. i can not seem to be able to create a new encrypted volume is a system volume,what gives?
+5. I can not seem to be able to create a new encrypted volume is a system volume,what gives?
+   For security reasons,actions like creating new volumes,adding keys to volumes or removing keys
+   from volumes are restricted to root user or to normal users who are members of group "zulucrypt".
 
-6. i can not seem to be able to mount an unencrypted volume in zuluMount,whats going on?
+6. I can not seem to be able to mount an unencrypted volume in zuluMount,whats going on?
+   For security reasons,mounting unencrypted system volumes in zuluMount is restricted to root user
+   or normal users who are a member of group "zulumount".To work around this limitation,set up the 
+   volume to have an entry in "/etc/fstab" and with "user" option set.
 
+7. Why is my external hard drive that is clearly "non system" identified as "system".
+   You must have udev enabled. This is a problem with udev and please consult its documentation
+   to see how you can work around the problem from their end.You can set zuluCrypt/zuluMount to see
+   the volume as non system by following instructions in entry number 3 of this FAQ.
