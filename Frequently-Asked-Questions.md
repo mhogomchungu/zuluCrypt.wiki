@@ -29,7 +29,10 @@
    or normal users who are a member of group "zulumount".To work around this limitation,set up the 
    volume to have an entry in "/etc/fstab" and with "user" option set.
 
-7. Why is my external hard drive that is clearly "non system" identified as "system".
+## 7. Why is my external hard drive that is clearly "non system" identified as "system".
    You must have udev enabled. This is a problem with udev and please consult its documentation
    to see how you can work around the problem from their end.You can set zuluCrypt/zuluMount to see
    the volume as non system by following instructions in entry number 3 of this FAQ.
+
+## 8. I can not seem to be able to unlock encfs volume,what is going on?
+   Make sure you have encfs installed and its located at "/usr/bin/".
