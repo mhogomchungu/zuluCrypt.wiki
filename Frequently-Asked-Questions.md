@@ -12,7 +12,7 @@
 
 ## 3. How can i make a volume identified as "system" to be "non system"?
    Add it to "/etc/zuluCrypt/nonsystem_volumes.list".
-   The addition above can be done with a GUI by starting zuluCrypt-gui from root's account and the
+   The addition above can be done with a GUI by starting zuluCrypt-gui from root's account and then
    clicking the menu->options->manage system volumes.
 
 ## 4. How can i make a volume identified as "non system" to be "system"?
@@ -21,13 +21,12 @@
    clicking the menu->options->manage non system volumes.
 
 ## 5. I can not seem to be able to create a new encrypted volume in my hard drive,what gives?
-   For security reasons,actions like creating new volumes,adding keys to volumes or removing keys
-   from "system volumes" are restricted to root user or to normal users who are members of group "zulucrypt".
+   For security reasons,in "system volumes",actions like creating new volumes,adding keys to volumes or removing keys from volumes are restricted to root user or to normal users who are members of group "zulucrypt".
 
 ## 6. I can not seem to be able to mount an unencrypted volume in zuluMount,whats going on?
    For security reasons,mounting unencrypted "system volumes" in zuluMount is restricted to root user
    or normal users who are a member of group "zulumount".To work around this limitation,set up the 
-   volume to have an entry in "/etc/fstab" and with "user" option set.
+   volume to have an entry in "/etc/fstab" and with "user" option set or add the following to "/etc/zuluCrypt/nonsystem_volumes.list".
 
 ## 7. Why is my external hard drive that is clearly "non system" identified as "system".
    You must have udev enabled. This is a problem with udev and please consult its documentation
