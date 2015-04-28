@@ -34,4 +34,18 @@
    the volume as non system by following instructions in entry number 3 of this FAQ. The following link gives more insight of udev's problem: http://lamarque-lvs.blogspot.com/2011/07/e-sata-solid-and-udisks-part-2.html
 
 ## 8. I can not seem to be able to unlock encfs volume,what is going on?
-   Make sure you have encfs installed and its located at "/usr/bin/".
+   Make sure you have "encfs" program installed and its located at "/usr/bin/".
+
+## 9. How do i make a debian package for zuluCrypt?
+   Instructions for doing so are here[1]. Replace "4.7.6" with "4.7.5" in step 4 if you are building 
+   version "4.7.5" of zuluCrypt. Version "4.7.6" is not released yet.
+
+   [1] https://raw.githubusercontent.com/mhogomchungu/zuluCrypt/master/debian_package_info/BUILD_INSTRUCTIONS
+
+## 10. zuluCrypt volumes do not show up in nautilus left panel,whose bug is it?
+   zuluCrypt by default creates its mount points at "/run/media/private/$USER" and nautilus doesn't
+   seem to like this path and decides to not show them.
+
+   The problem is on nautilus and i think the solution is for nautilus to display all mount points a 
+   user has access to instead of cherry picking "blessed paths" where mount point must reside for them
+   to be displayed.
