@@ -1,4 +1,5 @@
-## 1. Command to unlock a volume.
+
+## Command to unlock a volume.
 
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -f /home/keyFile@
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx@
