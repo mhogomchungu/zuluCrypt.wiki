@@ -1,10 +1,10 @@
 **1. Commands to unlock a volume.**
 
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -f /home/keyFile@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -G gpg@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -F keyFile1 -F keyfile2@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx -t vcrypt@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -f /home/keyFile@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -G gpg@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt@
 
 Explanations for the above options.
 
@@ -22,28 +22,30 @@ Explanations for the above options.
 
 **2. Commands to lock a volume.**
 
-@example: zuluCrypt-cli -q -d /dev/sdc1@
+@zuluCrypt-cli -q -d /dev/sdc1@
 
 
 
 **3. Commands to print volume properties of an unlocked volume.**
 
-@example: zuluCrypt-cli -s -d /dev/sdc1@
+@zuluCrypt-cli -s -d /dev/sdc1@
 
 
 
 **4. Command to use to get a list of all volumes.**
-@example: zuluCrypt-cli -A@
+@zuluCrypt-cli -A@
 
 
 
 **5. Command to use to get a list of system volumes.**
-@example: zuluCrypt-cli -S@
+@zuluCrypt-cli -S@
 
 
 
 **6. Command to use to get a list of non system volumes.**
-@example: zuluCrypt-cli -N@
+@zuluCrypt-cli -N@
 
 
+**7. Command to print a list of unlocked volumes.**
+@zuluCrypt-cli -L@
 **documentations for more options to follow**
