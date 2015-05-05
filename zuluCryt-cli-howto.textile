@@ -1,0 +1,4 @@
+## 1. Command to unlock a volume.
+@zuluCrypt-cli -o device_path -m mount_path_postfix -e mount_options -p passphrase -f keyfile>@
+
+
