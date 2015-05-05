@@ -1,5 +1,5 @@
 
-## Command to unlock a volume.
+## Commands to unlock a volume.
 
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -f /home/keyFile@
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx@
@@ -9,18 +9,18 @@
 Explanations for the above options.
 
 -o : required option as a directive to unlock a volume.
-
 -d : required option that points to a  device with an encrypted container.
-
 -m : an optional option used to customize mount point path.
-
--e : mount options. "ro" means "read only" and "rw" means "read write"
-
+-e : mount options. "ro" means "read only" and "rw" means "read write".
 -f : optional argument that points to a file to be used as a keyfile.
-
 -p : optional argument that takes a passphrase from command line argument.
-
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
+-t : -t "vcrypt" is required to unlock a VeraCrypt volume.
 
--t : required option if a volume to be unlocked is a VeraCrypt volume.The argument to use is "vcrypt".
+## commands to lock a volume.
 
+@example: zuluCrypt-cli -q -d /dev/sdc1@
+
+## commands to print volume properties of an unlocked volume.
+
+@example: zuluCrypt-cli -s -d /dev/sdc1@
