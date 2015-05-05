@@ -1,5 +1,5 @@
 
-## Commands to unlock a volume.
+## 1. Commands to unlock a volume.
 
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -f /home/keyFile@
 @example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx@
@@ -17,10 +17,10 @@ Explanations for the above options.
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
 -t : -t "vcrypt" is required to unlock a VeraCrypt volume.
 
-## commands to lock a volume.
+## 2. commands to lock a volume.
 
 @example: zuluCrypt-cli -q -d /dev/sdc1@
 
-## commands to print volume properties of an unlocked volume.
+## 3. commands to print volume properties of an unlocked volume.
 
 @example: zuluCrypt-cli -s -d /dev/sdc1@
