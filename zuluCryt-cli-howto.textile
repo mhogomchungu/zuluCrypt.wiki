@@ -46,3 +46,4 @@ Explanations for the above options.
 @example: zuluCrypt-cli -N@
 
 
+** documentations for more options to follow **
