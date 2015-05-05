@@ -32,20 +32,22 @@ Explanations for the above options.
 
 
 
-**4. Command to use to get a list of all volumes.**
-@zuluCrypt-cli -A@
+**4. Command to use to get a list of all volumes. "-T" is optional.**
+@zuluCrypt-cli -A -T@
 
 
 
-**5. Command to use to get a list of system volumes.**
-@zuluCrypt-cli -S@
+**5. Command to use to get a list of system volumes. "-T" is optional.**
+@zuluCrypt-cli -S -T@
 
 
 
-**6. Command to use to get a list of non system volumes.**
-@zuluCrypt-cli -N@
+**6. Command to use to get a list of non system volumes. "-T" is optional.**
+@zuluCrypt-cli -N -T@
 
 
 **7. Command to print a list of unlocked volumes.**
 @zuluCrypt-cli -L@
+
+
 **documentations for more options to follow**
