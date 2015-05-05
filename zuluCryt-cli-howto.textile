@@ -11,7 +11,7 @@ Explanations for the above options.
 -o : required option as a directive to unlock a volume.
 -d : required option that points to a  device with an encrypted container.
 -m : an optional option used to customize mount point path.
--e : mount options. "ro" means "read only" and "rw" means "read write".
+-e : mount options. "ro" means "read only" and "rw" means "read and write".
 -f : optional argument that points to a file to be used as a keyfile.
 -p : optional argument that takes a passphrase from command line argument.
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
@@ -19,9 +19,11 @@ Explanations for the above options.
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.
 
 
+
 **2. Commands to lock a volume.**
 
 @example: zuluCrypt-cli -q -d /dev/sdc1@
+
 
 
 **3. Commands to print volume properties of an unlocked volume.**
@@ -29,12 +31,15 @@ Explanations for the above options.
 @example: zuluCrypt-cli -s -d /dev/sdc1@
 
 
+
 **4. Command to use to get a list of all volumes.**
 @example: zuluCrypt-cli -A@
 
 
+
 **5. Command to use to get a list of system volumes.**
 @example: zuluCrypt-cli -S@
+
 
 
 **6. Command to use to get a list of non system volumes.**
