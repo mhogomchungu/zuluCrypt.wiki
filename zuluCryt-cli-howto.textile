@@ -1,9 +1,9 @@
 ## Command to unlock a volume.
 
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -f /home/keyFile@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p passphrase@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
-@example: zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p passphrase -t vcrypt@
+@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -f /home/keyFile@
+@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx@
+@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -F keyFile1 -F keyfile2@
+@example: zuluCrypt-cli -o -d /dev/sdc1 -m bla -e ro -p xxx -t vcrypt@
 
 Explanations for the above options.
 
