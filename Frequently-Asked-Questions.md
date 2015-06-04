@@ -39,8 +39,7 @@ How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCryp
    Make sure you have "encfs" program installed and its located at "/usr/bin/".
 
 ## 9. How do i make a debian package for zuluCrypt?
-   Instructions for doing so are here[1]. Replace "4.7.6" with "4.7.5" in step 4 if you are building 
-   version "4.7.5" of zuluCrypt. Version "4.7.6" is not released yet.
+   Instructions for doing so are here[1].
 
    [1] https://raw.githubusercontent.com/mhogomchungu/zuluCrypt/master/debian_package_info/BUILD_INSTRUCTIONS
 
