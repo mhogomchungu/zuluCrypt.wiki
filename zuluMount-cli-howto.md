@@ -17,34 +17,34 @@ Explanations for the above options.
 -t : -t "vcrypt" is required if a volume to be mounted is a VeraCrypt volume.  
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.  
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
-
+-o : optional argument that takes size in sectors of where a plain plain-dmcrypt volume is.
 
 
 **2. Commands to lock a volume.**  
-@zuluMount-cli -q -d /dev/sdc1@
+    zuluMount-cli -q -d /dev/sdc1
 
 
 **3. Commands to print volume properties of an unlocked volume.**  
-@zuluMount-cli -s -d /dev/sdc1@
+    zuluMount-cli -s -d /dev/sdc1
 
 
 
 **4. Command to print an expanded list of mounted volumes**  
-@zuluMount-cli -l@
+    zuluMount-cli -l
 
 
 
 **5. Command to use to get a list of system volumes.**  
-@zuluMount-cli -S@
+    zuluMount-cli -S
 
 
 
 **6. Command to use to get a list of non system volumes.**  
-@zuluMount-cli -N@
+    zuluMount-cli -N
 
 
 **7. Command to print a list of all volumes.**  
-@zuluMount-cli -A@
+    zuluMount-cli -A
 
 
 
