@@ -16,7 +16,7 @@ Explanations for the above options.
 -p : optional argument that takes a passphrase from command line argument.  
 -t : -t "vcrypt" is required if a volume to be mounted is a VeraCrypt volume.  
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.  
--F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
+-F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.   
 -o : optional argument that takes size in sectors of where a plain plain-dmcrypt volume is.
 
 
