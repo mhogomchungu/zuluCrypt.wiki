@@ -1,3 +1,10 @@
+zuluMount is a general purpose mounting tool that can mount unencrypted volumes and
+zuluCrypt supported encrypted volumes.
+
+zuluMount should be the tool to use if all you want to do is mount and unmount volumes
+as its better tuned for this purpose.
+
+
 **1. Commands to unlock a volume.**
 
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -f /home/keyFile    
@@ -20,30 +27,36 @@ Explanations for the above options.
 -o : optional argument that takes size in sectors of where a plain plain-dmcrypt volume is.
 
 
-**2. Commands to lock a volume.**  
+**2. Commands to lock a volume.** 
+ 
     zuluMount-cli -q -d /dev/sdc1
 
 
 **3. Commands to print volume properties of an unlocked volume.**  
+
     zuluMount-cli -s -d /dev/sdc1
 
 
 
 **4. Command to print an expanded list of mounted volumes**  
+
     zuluMount-cli -l
 
 
 
 **5. Command to use to get a list of system volumes.**  
+
     zuluMount-cli -S
 
 
 
 **6. Command to use to get a list of non system volumes.**  
+
     zuluMount-cli -N
 
 
 **7. Command to print a list of all volumes.**  
+
     zuluMount-cli -A
 
 
