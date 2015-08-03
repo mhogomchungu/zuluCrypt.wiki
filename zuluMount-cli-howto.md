@@ -29,7 +29,7 @@ Explanations for the above options.
 
 **2. Commands to lock a volume.** 
  
-    zuluMount-cli -q -d /dev/sdc1
+    zuluMount-cli -u -d /dev/sdc1
 
 
 **3. Commands to print volume properties of an unlocked volume.**  
