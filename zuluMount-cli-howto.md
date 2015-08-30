@@ -11,7 +11,7 @@ as its better tuned for this purpose.
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -F /home/keyFile0 -F /home/keyFile1  
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase  
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vera  
-    zuluMount-cli -m -d /dev/sdc1 -o 1024 -z blabla -e ro -p passphrase -t vera  
+    zuluMount-cli -m -d /dev/sdc1 -o 1024 -z blabla -e ro -p passphrase  
 
 
 Explanations for the above options.  
