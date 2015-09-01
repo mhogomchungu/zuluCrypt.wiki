@@ -50,3 +50,10 @@ How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCryp
    The problem is on nautilus and i think the solution is for nautilus to display all mount points a 
    user has access to instead of cherry picking "blessed paths" where mount point must reside for them
    to be displayed.
+
+## 11. How do i unlock a veraCrypt volume that uses a PIM value?
+
+   FAQ for both zuluCrypt-cli and zuluMount-cli has info on how to do it from the CLI.From GUI,
+   this functionality is exposed only in zuluMount-gui and the prompt to enter the PIM
+   value is in the menu that can be activated by clicking "options" button on the dialog that asks
+   for a password to unlock a volume.
