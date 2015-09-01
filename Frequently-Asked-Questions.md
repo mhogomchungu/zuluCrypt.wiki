@@ -51,9 +51,16 @@ How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCryp
    user has access to instead of cherry picking "blessed paths" where mount point must reside for them
    to be displayed.
 
-## 11. How do i unlock a veraCrypt volume that uses a PIM value?
+## 11. How do i unlock a VeraCrypt volume that uses a PIM value?
 
    FAQ for both zuluCrypt-cli and zuluMount-cli has info on how to do it from the CLI.From GUI,
    this functionality is exposed only in zuluMount-gui and the prompt to enter the PIM
    value is in the menu that can be activated by clicking "options" button on the dialog that asks
    for a password to unlock a volume.
+
+## 12. How do i create a VeraCrypt volume that uses a PIM value?
+
+   VeraCrypt volumes that use a PIM value can currently be created only from the terminal. An example
+   that shows how to create a VeraCrypt volume in "/dev/sdc1" that uses a PIM value of "15" and a password
+   value of "xxx" and using default crypto properties is:
+   ```zuluCrypt-cli -ck -d /dev/sdX -t vcrypt -p xxx -g "/dev/urandom.aes.xts-plain64.256.sha512.15"```
