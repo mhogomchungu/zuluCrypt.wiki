@@ -10,7 +10,8 @@ as its better tuned for this purpose.
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -f /home/keyFile    
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -F /home/keyFile0 -F /home/keyFile1  
     zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase  
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vera  
+    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt 
+    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt.PIM_VALUE
     zuluMount-cli -m -d /dev/sdc1 -o 1024 -z blabla -e ro -p passphrase  
 
 
@@ -21,7 +22,8 @@ Explanations for the above options.
 -e : optional argument for mount options. "ro" means "read only" and "rw" means "read and write".  
 -f : optional argument that points to a file to be used as a keyfile.  
 -p : optional argument that takes a passphrase from command line argument.  
--t : -t "vcrypt" is required if a volume to be mounted is a VeraCrypt volume.  
+-t : -t "vcrypt" is required if a volume to be mounted is a VeraCrypt volume. 
+-t : -t "vcrypt.PIM_VALUE" is required if a volume to be mounted is a VeraCrypt volume with a PIM value of "PIM_VALUE".
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.  
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.   
 -o : optional argument that takes size in sectors of where a plain plain-dmcrypt volume is.
