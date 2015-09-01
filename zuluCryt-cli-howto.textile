@@ -5,6 +5,7 @@
 @zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -G gpg@
 @zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
 @zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt@
+@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt.PIM_VALUE@
 
 Explanations for the above options.
 
@@ -16,6 +17,7 @@ Explanations for the above options.
 -p : optional argument that takes a passphrase from command line argument.
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
 -t : -t "vcrypt" is required to unlock a VeraCrypt volume.
+-t : -t "vcrypt.PIM_VALUE" is required to unlock a VeraCrypt volume that uses a PIM value of "PIM_VALUE"
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.
 
 
