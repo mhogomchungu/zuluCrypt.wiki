@@ -65,26 +65,26 @@ How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCryp
    value of "xxx" and using default crypto properties is:
    ```zuluCrypt-cli -ck -d /dev/sdX -t vcrypt -p xxx -g /dev/urandom.aes.xts-plain64.256.sha512.15```
 
-## 13. How do i mount a file system with different options?
+## 13. How do i mount a file system with different file system options?
 
-   The ability to mount a file system with user specified options is exposed only in zuluMount. In
-   zuluMount-cli, file system options can be set using "-Y" switch. Example on how to mount a vfat file 
-   system hosted in "/dev/sdc1" with "utf8" options is:
+   The ability to mount a file system with user specified file system options is exposed only in 
+   zuluMount. In zuluMount-cli, file system options can be set using "-Y" switch. Example on how to mount 
+   a vfat file system hosted in "/dev/sdc1" with "utf8" options is:
    ```zuluMount-cli -m -d /dev/sdc1 -Y utf8``` .Options are separated by a comma.
 
-   It is possible to set the file system mount option in zuluMount-gui by clicking the "options" button 
+   It is possible to set the file system mount option in zuluMount-gui by clicking the "Options" button 
    at the mount dialog followed by selecting "Set File System Options".
 
    Persistent file system options can also be set through two configuration files.
 
    ```/etc/zuluCrypt/fs_options``` configuration file hosts options that are set per volume. An example
    that shows two entries in the above config file that direct what volume should be mounted with what
-   options is below:
+   file system options is below:
    ```
     UUID="368D-0BFB" utf8
     UUID="553Q-7CA0" iocharset=iso8859-1
    ```
-   blkid too can be used to find out file system's UUID.
+   blkid tool can be used to find out file system's UUID.
 
    ```/etc/zuluCrypt/generic_fs_options``` configuration file hosts options that are set per file system.
    An example that shows two entries in the above config file that direct what volume should be mounted 
