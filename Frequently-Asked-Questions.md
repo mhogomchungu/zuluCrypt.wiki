@@ -94,7 +94,7 @@ How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCryp
     ext4 data=ordered
    ```
 
-# 14. Can i have a secured conversation with you?
+## 14. Can i have a secured conversation with you?
 
    Yes,you can send me an email at ```mhogomchungu@gmail.com``` encrypted with the following public key
    ```
