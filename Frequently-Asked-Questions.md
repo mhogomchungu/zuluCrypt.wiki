@@ -1,6 +1,8 @@
 
 How to for using zuluCrypt-cli is here: https://github.com/mhogomchungu/zuluCrypt/wiki/zuluCryt-cli-howto
 
+How to for using zuluMount-cli is here: https://github.com/mhogomchungu/zuluCrypt/wiki/zuluMount-cli-howto
+
 ## 1. What is a system volume?
    A "system volume" is defined as a volume that is either known to the system or resides in a hard drive
    that is located inside the computer.A volumes is defined to be known to the system if it has an
