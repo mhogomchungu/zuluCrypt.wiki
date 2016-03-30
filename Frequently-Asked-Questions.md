@@ -63,9 +63,8 @@ How to for using zuluMount-cli is here: https://github.com/mhogomchungu/zuluCryp
 ## 12. How do i create a VeraCrypt volume that uses a PIM value?
 
    VeraCrypt volumes that use a PIM value can currently be created only from the terminal. An example
-   that shows how to create a VeraCrypt volume in "/dev/sdX" that uses a PIM value of "15" and a password
-   value of "xxx" and using default crypto properties is:
-   ```zuluCrypt-cli -ck -d /dev/sdX -t vcrypt -p xxx -g /dev/urandom.aes.xts-plain64.256.sha512.15```
+   that shows how to create a VeraCrypt volume in "/dev/sdX" that uses a PIM value of "15" and using default crypto properties is:
+   ```zuluCrypt-cli -ck -d /dev/sdX -t vcrypt -g /dev/urandom.aes.xts-plain64.256.sha512.15```
 
 ## 13. How do i mount a file system with different file system options?
 
