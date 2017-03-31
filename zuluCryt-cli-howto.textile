@@ -1,14 +1,21 @@
+If these commands fail with "ERROR: setgroups() failed: Operation not permitted" Error,then
+
+1. Invoke them using sudo/su/pkexec or,
+2. Uninstall the version you have(you probably got it from your distro) and install the version i provide
+   on the  project's main page. My packages do not have this problem.
+
 **1. Commands to unlock a volume.**
 
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -f /home/keyFile@
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx@
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -G gpg@
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt@
-@zuluCrypt-cli -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt.PIM_VALUE@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -f /home/keyFile@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -G gpg@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt.PIM_VALUE@
 
 Explanations for the above options.
-
+-K : this options takes user id of the person who is invoking the command.It is a necessary option if the command
+     is invoked using "sudo","pkexec" or "su".
 -o : required option as a directive to unlock a volume.
 -d : required option that points to a  device with an encrypted container.
 -m : an optional option used to customize mount point path.
@@ -24,7 +31,7 @@ Explanations for the above options.
 
 **2. Commands to lock a volume.**
 
-@zuluCrypt-cli -q -d /dev/sdc1@
+@zuluCrypt-cli -K $UID -q -d /dev/sdc1@
 
 
 
