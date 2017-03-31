@@ -4,18 +4,24 @@ zuluCrypt supported encrypted volumes.
 zuluMount should be the tool to use if all you want to do is mount and unmount volumes
 as its better tuned for this purpose.
 
+If these commands fail with @ERROR: setgroups() failed: Operation not permitted@ error,then
+
+1. Invoke them using sudo/su/pkexec or,
+2. Uninstall the version you have(you probably got it from your distro) and install the version i provide
+   on the  project's main page. My packages do not have this problem.
 
 **1. Commands to unlock a volume.**
 
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -f /home/keyFile    
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -F /home/keyFile0 -F /home/keyFile1  
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase  
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt 
-    zuluMount-cli -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt.PIM_VALUE
-    zuluMount-cli -m -d /dev/sdc1 -o 1024 -z blabla -e ro -p passphrase  
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -z blabla -e ro -f /home/keyFile    
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -z blabla -e ro -F /home/keyFile0 -F /home/keyFile1  
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -z blabla -e ro -p passphrase  
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt 
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -z blabla -e ro -p passphrase -t vcrypt.PIM_VALUE
+    zuluMount-cli -K $UID -m -d /dev/sdc1 -o 1024 -z blabla -e ro -p passphrase  
 
 
 Explanations for the above options.  
+-K : this options takes user id of the person who is invoking the command.It is a necessary option if the command is invoked using "sudo","pkexec" or "su".
 -m : required option as a directive to mount a volume.  
 -d : required option that points to a  device with an encrypted container.  
 -z : optional argument used to customize mount point path.  
@@ -31,12 +37,12 @@ Explanations for the above options.
 
 **2. Commands to lock a volume.** 
  
-    zuluMount-cli -u -d /dev/sdc1
+    zuluMount-cli -K $UID -u -d /dev/sdc1
 
 
 **3. Commands to print volume properties of an unlocked volume.**  
 
-    zuluMount-cli -s -d /dev/sdc1
+    zuluMount-cli -K $UID -s -d /dev/sdc1
 
 
 
