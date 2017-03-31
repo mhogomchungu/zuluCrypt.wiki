@@ -22,6 +22,7 @@ If these commands fail with @ERROR: setgroups() failed: Operation not permitted@
 
 Explanations for the above options.  
 -K : this options takes user id of the person who is invoking the command.It is a necessary option if the command is invoked using "sudo","pkexec" or "su".
+
 -m : required option as a directive to mount a volume.  
 -d : required option that points to a  device with an encrypted container.  
 -z : optional argument used to customize mount point path.  
