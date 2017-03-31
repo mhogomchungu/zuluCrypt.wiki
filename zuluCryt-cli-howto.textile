@@ -1,4 +1,4 @@
-If these commands fail with "ERROR: setgroups() failed: Operation not permitted" Error,then
+If these commands fail with @ERROR: setgroups() failed: Operation not permitted@ Error,then
 
 1. Invoke them using sudo/su/pkexec or,
 2. Uninstall the version you have(you probably got it from your distro) and install the version i provide
