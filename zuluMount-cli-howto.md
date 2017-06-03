@@ -4,10 +4,10 @@ zuluCrypt supported encrypted volumes.
 zuluMount should be the tool to use if all you want to do is mount and unmount volumes
 as its better tuned for this purpose.
 
-If these commands fail with @ERROR: setgroups() failed: Operation not permitted@ error,then
+If these commands fail with @ERROR: setgroups() failed: Operation not permitted@ error, then
 
 1. Invoke them using sudo/su/pkexec or,
-2. Uninstall the version you have(you probably got it from your distro) and install the version i provide
+2. Uninstall the version you have (you probably got it from your distro) and install the version i provide
    on the  project's main page. My packages do not have this problem.
 
 **1. Commands to unlock a volume.**
@@ -21,7 +21,7 @@ If these commands fail with @ERROR: setgroups() failed: Operation not permitted@
 
 
 Explanations for the above options.  
--K : this options takes user id of the person who is invoking the command.It is a necessary option if the command is invoked using "sudo","pkexec" or "su".
+-K : this options takes user id of the person who is invoking the command. It is a necessary option if the command is invoked using "sudo", "pkexec" or "su".
 
 -m : required option as a directive to mount a volume.  
 -d : required option that points to a  device with an encrypted container.  
@@ -47,7 +47,7 @@ Explanations for the above options.
 
 
 
-**4. Command to print an expanded list of mounted volumes**  
+**4. Command to print an expanded list of mounted volumes.**  
 
     zuluMount-cli -l
 
