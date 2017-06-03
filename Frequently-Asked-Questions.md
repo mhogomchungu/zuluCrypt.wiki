@@ -6,7 +6,7 @@ How to for using zuluMount-cli is here: https://github.com/mhogomchungu/zuluCryp
 ## 1. What is a system volume?
    A "system volume" is defined as a volume that is either known to the system or resides in a hard drive
    that is located inside the computer. A volumes is defined to be known to the system if it has an
-   entry in "/etc/fstab","/etc/crypttab", "/etc/zuluCrypt/system_volumes.list" or if udev identifies it
+   entry in "/etc/fstab", "/etc/crypttab", "/etc/zuluCrypt/system_volumes.list" or if udev identifies it
    as system if udev is enabled.
 
 ## 2. What is a non system volume?
