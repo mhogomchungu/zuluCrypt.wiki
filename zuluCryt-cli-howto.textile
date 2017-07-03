@@ -26,7 +26,7 @@ Explanations for the above options.
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
 -t : -t "vcrypt" is required to unlock a VeraCrypt volume.
 -t : -t "vcrypt.PIM_VALUE" is required to unlock a VeraCrypt volume that uses a PIM value of "PIM_VALUE"
--t : -t plain.aes.xts-plain64.256.sha256.0 is required to unlock a PLAIN dm-crypt volume with those properties.
+-t : -t plain.aes.xts-plain64.256.sha256.0 is required to unlock a PLAIN dm-crypt volume with those properties. The last argument is volume offset in sectors.
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.
 
 
