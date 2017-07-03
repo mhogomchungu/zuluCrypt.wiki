@@ -14,6 +14,7 @@ If these commands fail with @ERROR: setgroups() failed: Operation not permitted@
 @zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt.PIM_VALUE@
 @zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t plain.aes.xts-plain64.256.sha256.0@
 
+```
 Explanations for the above options.
 -K : this options takes user id of the person who is invoking the command. It is a necessary option if the command
      is invoked using "sudo", "pkexec" or "su".
@@ -28,7 +29,7 @@ Explanations for the above options.
 -t : -t "vcrypt.PIM_VALUE" is required to unlock a VeraCrypt volume that uses a PIM value of "PIM_VALUE"
 -t : -t plain.aes.xts-plain64.256.sha256.0 is required to unlock a PLAIN dm-crypt volume with those properties. The last argument is volume offset in sectors.
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.
-
+```
 
 
 **2. Commands to lock a volume.**
