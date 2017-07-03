@@ -12,7 +12,7 @@ If these commands fail with @ERROR: setgroups() failed: Operation not permitted@
 @zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -F keyFile1 -F keyfile2@
 @zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt@
 @zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t vcrypt.PIM_VALUE@
-@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t aes.xts-plain64.256.sha256.0@
+@zuluCrypt-cli -K $UID -o -d /dev/sdc1 -m blabla -e ro -p xxx -t plain.aes.xts-plain64.256.sha256.0@
 
 Explanations for the above options.
 -K : this options takes user id of the person who is invoking the command. It is a necessary option if the command
@@ -26,13 +26,7 @@ Explanations for the above options.
 -F : optional argument that takes multiple keyfiles when unlocking TrueCrypt or VeraCrypt volumes.
 -t : -t "vcrypt" is required to unlock a VeraCrypt volume.
 -t : -t "vcrypt.PIM_VALUE" is required to unlock a VeraCrypt volume that uses a PIM value of "PIM_VALUE"
--t : -t aes.xts-plain64.256.sha256.0 is required to unlock a PLAIN dm-crypt volume with those properties.
-     The argument is dot separated and should be changed to reflect volume properties.
-     The first argument is cipher.
-     The second argument is mode of the cipher.
-     The third argument is key size in bits.
-     The fourth argument is hash algorithm.
-     The fifth argument is the volume offset in sectors.
+-t : -t plain.aes.xts-plain64.256.sha256.0 is required to unlock a PLAIN dm-crypt volume with those properties.
 -G : optional argument that takes a name of a plugin to be used to get a passphrase.
 
 
